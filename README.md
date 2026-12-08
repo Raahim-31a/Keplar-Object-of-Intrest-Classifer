@@ -88,6 +88,3 @@ Python, pandas, NumPy, scikit-learn, XGBoost, PyTorch, lightkurve, Matplotlib.
 - NASA Exoplanet Archive, KOI cumulative table.
 - Kepler light curves via MAST, accessed with `lightkurve`.
 
-## License
-
-<!-- Add a license -->
